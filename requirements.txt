@@ -8,7 +8,7 @@ markitdown[all]==0.1.8
 pypdfium2>=4.30.0
 # Imported directly by GLM-OCR (page images: EXIF rotation, scaling). Already
 # installed through markitdown/pdfplumber; listed for the same reason.
-Pillow>=10.1
+Pillow>=13.0.0
 # Imported directly by the layout model add-on's runner (app/core/engines/layout_model.py,
 # in the MarkItDown worker). Already installed through markitdown's magika, with
 # these same lower bounds; listed for the same reason.
